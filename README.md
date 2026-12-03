@@ -8,7 +8,7 @@ Protótipo jogável feito com Phaser 3 + TypeScript + Vite. Toda a arte (criatur
 coxilhas, ícones) é gerada por código com `Graphics`/`RenderTexture`; os sons são sintetizados com
 Web Audio.
 
-**Jogar online (GitHub Pages):** https://dunkelhai.github.io/lendas-do-pampa/
+**Jogar online (GitHub Pages):** https://tcherex.github.io/lendas-do-pampa/
 
 ## Como se joga
 
@@ -108,7 +108,7 @@ src/
 
 ## Créditos
 
-- Código e arte gerada por código: dunkelhai (com auxílio de IA).
+- Código e arte gerada por código: Alysson Borges ([Tchê-Rex Games](https://github.com/tcherex)), com auxílio de IA.
 - Fontes: [Bangers](https://fonts.google.com/specimen/Bangers) e
   [Nunito](https://fonts.google.com/specimen/Nunito) via Google Fonts (SIL Open Font License).
 - Lendas folclóricas de domínio público do Rio Grande do Sul (Negrinho do Pastoreio, Lobisomem,
@@ -155,3 +155,18 @@ src/
 - Segunda fase da Teiniaguá (forma de moça) e animações de ataque próprias por criatura.
 - Melhorias de carta (upgrade) e tooltip de palavras-chave ao passar o mouse.
 - Trilha sonora ambiente e mixagem de volume na pausa.
+
+## Licença
+
+Este jogo é aberto para estudar, jogar e modificar, **mas não para lucrar com ele**.
+
+| O quê | Licença | Pode | Não pode |
+|---|---|---|---|
+| **Código** (`src/`, configs) | [PolyForm Noncommercial 1.0.0](LICENSE.md) | estudar, modificar, usar em aula, em projetos pessoais e de pesquisa | vender, usar em produto ou serviço pago |
+| **Arte, som, música, personagens e textos** | [CC BY-NC-ND 4.0](LICENSE-ASSETS.txt) | compartilhar como está, com crédito | uso comercial, versões modificadas |
+| **Nome e logo Tchê-Rex** | Todos os direitos reservados | citar o estúdio | usar como marca sua |
+
+Até o commit `4957bef` este projeto era distribuído sob a licença MIT; cópias obtidas até ali continuam valendo sob ela.
+
+Quer usar algo comercialmente? Fale com [@dunkelhai](https://github.com/dunkelhai).
+Contribuições seguem os [termos de contribuição](https://github.com/tcherex/.github/blob/main/CONTRIBUTING.md#termos-de-contribuição-importante).
