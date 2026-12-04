@@ -8,7 +8,7 @@ Protótipo jogável feito com Phaser 3 + TypeScript + Vite. Toda a arte (criatur
 coxilhas, ícones) é gerada por código com `Graphics`/`RenderTexture`; os sons são sintetizados com
 Web Audio.
 
-**Jogar online (GitHub Pages):** https://tcherex.github.io/lendas-do-pampa/
+**Jogar online (GitHub Pages):** https://tcherex.com/lendas-do-pampa/
 
 ## Como se joga
 
